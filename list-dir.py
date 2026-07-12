@@ -18,6 +18,8 @@ def listing(path):
     To navigate through the folders/files you can type their name or use their corrisponding number\n
     Commands:\n
     (Q) or (Quit) to Quit\n
+    Usage: list-dir.py [OPTIONS] PATH
+    Try 'list-dir.py --help' for help.
     (B) or (Back) to go back to the previous folder\n
     (H) or (Hidden) to show or hide hidden folders/file\n
     (OH) to show only hidden files\n
@@ -87,7 +89,6 @@ def listing(path):
         #prints all filepaths and their number, removing full name of the path
         #adding it to the user's input if needed. Made to shorten user inputted paths
         for filepath in all_path:
-            print(filepath[-4])
             if Path(filepath).is_dir():
                 colore = "\033[0;35m"
                 type_path = "🗀"
